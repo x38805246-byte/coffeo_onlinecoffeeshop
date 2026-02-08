@@ -1,0 +1,455 @@
+/* ================= Reset ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #fdfaf7;
+  color: #3a2a23;
+}
+
+/* ================= Header ================= */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+.logo  {
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #3a2a23;
+  font-size: larger;
+  
+}
+
+.btn-primary {
+  background: #6b3f2a;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #6b3f2a;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* ================= Hero ================= */
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 60px 80px;
+}
+
+.hero-text {
+  width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 64px;
+  color: #8a5a44;
+}
+
+.hero-text h2 {
+  margin: 10px 0;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  line-height: 1.6;
+}
+
+.hero-buttons button {
+  margin-right: 15px;
+}
+
+.stats {
+  display: flex;
+  margin-top: 30px;
+}
+
+.stats div {
+  margin-right: 30px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 20px;
+}
+
+.hero-image {
+  width: 50%;
+  text-align: right;
+
+}
+
+.hero-image img {
+  width: 80%;
+  border-radius: 10px;
+}
+
+/* ================= Products ================= */
+/* ================= Products Section ================= */
+.products {
+  padding: 80px;
+  text-align: center;
+}
+
+.sub-text {
+  margin-top: 8px;
+  color: #777;
+}
+
+/* Flex container */
+.product-flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: nowrap;      /* 4 cards always one row */
+  margin-top: 40px;
+}
+
+/* Product card */
+.product-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  flex: 1;
+  max-width: 25%;         /* 4 cards = 1 row */
+  text-align: center;
+}
+
+/* Product image */
+.product-card img {
+  width: 100%;
+  max-width: 160px;
+  margin: 0 auto;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Text */
+.product-card h4 {
+  margin: 15px 0 5px;
+}
+
+.product-card span {
+  font-weight: bold;
+}
+
+/* Button */
+.product-card button {
+  margin-top: 10px;
+  background: none;
+  border: none;
+  color: #6b3f2a;
+  cursor: pointer;
+}
+
+
+/* ================= CTA ================= */
+/* ================= CTA Section ================= */
+.cta {
+  margin: 40px;
+  background: #f3e6dd;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+}
+
+.cta img {
+  width: 40%;
+  border-radius : 20px;
+}
+
+/* Text inside CTA */
+.cta-text {
+  width: 60%;
+}
+
+.cta-text p {
+  margin-bottom: 20px; /* space between paragraph and h2 */
+  line-height: 1.6;
+  color: #3a2a23;
+}
+
+.cta-text h2 {
+  margin-bottom: 20px; /* space between h2 and button */
+}
+
+.cta-text button {
+  /* optional extra spacing */
+  padding: 12px 25px;
+  border-radius: 25px;
+}
+
+/* ================= Process Section ================= */
+/* ================= Process / About Us Section ================= */
+.process-section {
+  padding: 40px 80px; /* vertical gap kam, horizontal same */
+  background: #fdfaf7;
+  text-align: center;
+}
+
+/* Section heading */
+.process-section h2 {
+  text-align: center;
+  color: #6b3f2a;
+  margin-bottom: 50px;
+  font-size: 32px;
+}
+
+/* Flex container for left-center-right */
+.process-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px; /* thoda flexible gap for left/center/right */
+  flex-wrap: wrap;
+}
+
+/* Left & Right Columns */
+.process-left,
+.process-right {
+  width: 30%; /* balanced width for tight spacing */
+  text-align: left;
+}
+
+.process-left h3,
+.process-right h3 {
+  margin-bottom: 15px;
+  color: #6b3f2a;
+}
+
+.process-left p,
+.process-right p {
+  line-height: 1.6;
+  color: #3a2a23;
+}
+
+/* Center Image */
+.process-center {
+  width: 35%; /* center image thoda wider for balance */
+  text-align: center;
+}
+
+.process-center img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 15px;
+}
+
+/* About paragraph below image */
+.process-about {
+  margin-top: 30px; /* thoda kam space for tight layout */
+}
+
+.process-about p {
+  width: 60%;
+  margin: 0 auto;
+  line-height: 1.6;
+  color: #3a2a23;
+  text-align: center;
+}
+
+/* Responsive tweaks */
+@media (max-width: 1024px) {
+  .process-left,
+  .process-center,
+  .process-right {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .process-center img {
+    max-width: 300px;
+  }
+
+  .process-about p {
+    width: 80%;
+  }
+}
+
+
+/* Why Choose Us Section */
+.why-choose {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f3e6dd;
+  
+}
+
+.why-choose h2 {
+  color:#3a2a23;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.choose-icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.icon-box {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  padding: 25px;
+  width: 220px;
+  transition: 0.3s;
+}
+
+.icon-box img {
+  width: 60px;
+  margin-bottom: 15px;
+  
+}
+
+.icon-box h4 {
+  color: #6b3f2a;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.icon-box p {
+  font-size: 0.95rem;
+  color: #6b3f2a;
+  
+  
+}
+
+.icon-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+
+
+/* ================= Footer ================= */
+/* ================= Footer Auth Section ================= */
+/* ================= Footer Auth Form ================= */
+.footer {
+  background: #2a1a14;
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.footer-auth h3 {
+  margin-bottom: 25px;
+  color: #f3e6dd;
+}
+
+.auth-form {
+  background: #3a2a23;
+  padding: 30px;
+  border-radius: 20px;
+  width: 300px;
+  margin: 0 auto;
+}
+
+/* Login / Signup choice */
+.auth-choice {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.auth-choice label {
+  cursor: pointer;
+}
+
+/* Inputs */
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Button */
+.auth-form button {
+  width: 100%;
+  padding: 10px;
+  background: #6b3f2a;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Footer copyright */
+.footer-copy {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #ccc;
+}
+/* ================= Cart Dropdown ================= */
+.cart-dropdown {
+  position: absolute;
+  top: 70px;
+  right: 50px;
+  background: #fff;
+  border: 1px solid #6b3f2a;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  display: none;
+  flex-direction: column;
+  z-index: 1000;
+}
+
+.cart-dropdown.show {
+  display: flex;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #3a2a23;
+}
+
+.cart-item button {
+  background: #6b3f2a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 3px 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.cart-item button:hover {
+  background: #8a5a44;
+}
+
+
+
